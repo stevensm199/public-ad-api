@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/ads", "destination": "/api/index" },
+    { "source": "/ads/:id", "destination": "/api/index" }
+  ]
+}
